@@ -1,0 +1,24 @@
+{
+  "name": "@arc-route/explorer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lightweight CLI route explorer — query route definitions and status by id.",
+  "type": "module",
+  "bin": {
+    "arc-explore": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "explore": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@arc-route/execution": "workspace:*",
+    "@arc-route/types": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}

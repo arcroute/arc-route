@@ -1,0 +1,20 @@
+{
+  "name": "@arc-route/dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Network metrics dashboard stub — aggregates and prints cross-chain liquidity and route quality.",
+  "type": "module",
+  "bin": {
+    "arc-dashboard": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dashboard": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../packages/types/src/config.schema.json",
+  "version": 1,
+  "description": "Default router configuration for the arc-route routing engine. Values are tuned for mainnet-equivalent settlement cadence and conservative liquidity selection.",
+  "chains": ["ethereum", "optimism", "arbitrum", "polygon", "base", "arc"],
+  "maxHops": 3,
+  "topN": 5,
+  "minScoreThreshold": 0.45,
+  "settlementTimeoutSec": 1800,
+  "retry": {
+    "maxAttempts": 3,
+    "backoffBaseMs": 500,
+    "backoffMaxMs": 8000
+  },
+  "scoring": {
+    "weights": {
+      "cost": 0.35,
+      "speed": 0.2,
+      "reliability": 0.3,
+      "liquidity": 0.15
+    },
+    "normalization": "minmax",
+    "costScalingExponent": 1.1
+  },
+  "bridges": {
+    "allowlist": ["arc-bridge", "across", "stargate", "hop", "cctp", "layerzero"],
+    "denylist": [],
+    "defaults": {
+      "feeBps": 5,
+      "reliability": 0.99,
+      "avgTimeSec": 180
+    }
+  },
+  "limits": {
+    "minTransferAmount": "10000",
+    "maxTransferAmount": "1000000000000",
+    "maxSlippageBps": 50
+  }
+}

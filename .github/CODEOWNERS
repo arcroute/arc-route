@@ -1,0 +1,23 @@
+# CODEOWNERS for arc-route
+# Each line defines owners for a path glob. Later entries take precedence over
+# earlier ones. GitHub will automatically request review from these owners for
+# any PR that touches the matching paths.
+#
+# Syntax:
+#   <path pattern>  @user  @user2  @org/team
+#
+# Note: trailing comments are NOT supported on the same line as a rule; each
+# comment must be on its own line (as shown below).
+
+# Default owners for everything in the repository.
+*                                          @arcroute
+
+# Core packages — owned explicitly so reviews are always requested.
+/packages/routing-engine/                  @arcroute
+/packages/scoring/                         @arcroute
+
+# Documentation.
+/docs/                                     @arcroute
+
+# Repository tooling, CI/CD, and governance files.
+/.github/                                  @arcroute

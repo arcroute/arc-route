@@ -1,0 +1,34 @@
+{
+  "name": "@arc-route/client",
+  "version": "0.1.0",
+  "description": "Lightweight fetch-based HTTP client for the Arc Route routing-node API.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json",
+    "dev": "tsc -b tsconfig.json --watch --preserveWatchOutput",
+    "test": "vitest run --passWithNoTests",
+    "lint": "biome check src/",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .tsbuildinfo .turbo"
+  },
+  "dependencies": {
+    "@arc-route/shared": "workspace:*",
+    "@arc-route/types": "workspace:*"
+  }
+}

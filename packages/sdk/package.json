@@ -1,0 +1,40 @@
+{
+  "name": "@arc-route/sdk",
+  "version": "0.1.0",
+  "description": "Public client-facing SDK for the Arc Route cross-chain routing protocol.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "import": "./dist/client.js",
+      "default": "./dist/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json",
+    "dev": "tsc -b tsconfig.json --watch --preserveWatchOutput",
+    "test": "vitest run --passWithNoTests",
+    "lint": "biome check src/",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .tsbuildinfo .turbo"
+  },
+  "dependencies": {
+    "@arc-route/client": "workspace:*",
+    "@arc-route/shared": "workspace:*",
+    "@arc-route/types": "workspace:*"
+  }
+}

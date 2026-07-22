@@ -1,0 +1,34 @@
+{
+  "name": "@arc-route/execution",
+  "version": "0.1.0",
+  "description": "Atomic route execution pipeline with bridge adapters and settlement for the Arc Route protocol.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b tsconfig.json",
+    "dev": "tsc -b tsconfig.json --watch --preserveWatchOutput",
+    "test": "vitest run --passWithNoTests",
+    "lint": "biome check src/",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist .tsbuildinfo .turbo"
+  },
+  "dependencies": {
+    "@arc-route/shared": "workspace:*",
+    "@arc-route/types": "workspace:*"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "$schema": "../packages/types/src/liquidity.schema.json",
+  "version": 1,
+  "currency": "atomic-units",
+  "asOf": "2026-07-22T00:00:00Z",
+  "generatedBy": "arc-route/fixtures#liquidity",
+  "entries": [
+    {
+      "bridgeId": "arc-bridge",
+      "chain": "ethereum",
+      "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "available": "850000000000",
+      "depth": [
+        { "untilAmount": "10000000000", "priceImpactBps": 0 },
+        { "untilAmount": "100000000000", "priceImpactBps": 4 },
+        { "untilAmount": "500000000000", "priceImpactBps": 18 },
+        { "untilAmount": "850000000000", "priceImpactBps": 62 }
+      ]
+    },
+    {
+      "bridgeId": "arc-bridge",
+      "chain": "arc",
+      "token": "arcUSDC",
+      "available": "920000000000",
+      "depth": [
+        { "untilAmount": "50000000000", "priceImpactBps": 0 },
+        { "untilAmount": "500000000000", "priceImpactBps": 6 },
+        { "untilAmount": "920000000000", "priceImpactBps": 41 }
+      ]
+    },
+    {
+      "bridgeId": "across",
+      "chain": "ethereum",
+      "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "available": "610000000000",
+      "depth": [
+        { "untilAmount": "25000000000", "priceImpactBps": 1 },
+        { "untilAmount": "200000000000", "priceImpactBps": 8 },
+        { "untilAmount": "610000000000", "priceImpactBps": 35 }
+      ]
+    },
+    {
+      "bridgeId": "across",
+      "chain": "optimism",
+      "token": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+      "available": "440000000000",
+      "depth": [
+        { "untilAmount": "10000000000", "priceImpactBps": 1 },
+        { "untilAmount": "120000000000", "priceImpactBps": 7 },
+        { "untilAmount": "440000000000", "priceImpactBps": 28 }
+      ]
+    },
+    {
+      "bridgeId": "stargate",
+      "chain": "arbitrum",
+      "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "available": "305000000000",
+      "depth": [
+        { "untilAmount": "20000000000", "priceImpactBps": 2 },
+        { "untilAmount": "150000000000", "priceImpactBps": 11 },
+        { "untilAmount": "305000000000", "priceImpactBps": 33 }
+      ]
+    },
+    {
+      "bridgeId": "stargate",
+      "chain": "polygon",
+      "token": "0x3c499c542cEF5E3811e1192ce70d8cc03d5c3359",
+      "available": "180000000000",
+      "depth": [
+        { "untilAmount": "10000000000", "priceImpactBps": 3 },
+        { "untilAmount": "90000000000", "priceImpactBps": 14 },
+        { "untilAmount": "180000000000", "priceImpactBps": 44 }
+      ]
+    },
+    {
+      "bridgeId": "hop",
+      "chain": "base",
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bdA02913",
+      "available": "220000000000",
+      "depth": [
+        { "untilAmount": "15000000000", "priceImpactBps": 2 },
+        { "untilAmount": "110000000000", "priceImpactBps": 10 },
+        { "untilAmount": "220000000000", "priceImpactBps": 31 }
+      ]
+    },
+    {
+      "bridgeId": "cctp",
+      "chain": "ethereum",
+      "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "available": "750000000000",
+      "depth": [
+        { "untilAmount": "100000000000", "priceImpactBps": 0 },
+        { "untilAmount": "750000000000", "priceImpactBps": 5 }
+      ]
+    },
+    {
+      "bridgeId": "cctp",
+      "chain": "optimism",
+      "token": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+      "available": "520000000000",
+      "depth": [
+        { "untilAmount": "200000000000", "priceImpactBps": 0 },
+        { "untilAmount": "520000000000", "priceImpactBps": 3 }
+      ]
+    },
+    {
+      "bridgeId": "layerzero",
+      "chain": "arbitrum",
+      "token": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "available": "95000000000",
+      "depth": [
+        { "untilAmount": "30000000000", "priceImpactBps": 4 },
+        { "untilAmount": "95000000000", "priceImpactBps": 22 }
+      ]
+    }
+  ]
+}

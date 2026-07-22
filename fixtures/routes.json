@@ -1,0 +1,105 @@
+{
+  "$schema": "../packages/types/src/route.schema.json",
+  "version": 1,
+  "asOf": "2026-07-22T00:00:00Z",
+  "generatedBy": "arc-route/fixtures#routes",
+  "routes": [
+    {
+      "id": "route_0001_single_hop_cctp",
+      "sourceChain": "ethereum",
+      "sourceToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "destinationChain": "optimism",
+      "destinationToken": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+      "amount": "100000000",
+      "edges": [
+        {
+          "index": 0,
+          "bridgeId": "cctp",
+          "fromChain": "ethereum",
+          "toChain": "optimism",
+          "fromToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "toToken": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+          "fee": "500",
+          "estimatedTimeSec": 120,
+          "priceImpactBps": 0
+        }
+      ],
+      "totalFee": "500",
+      "estimatedTotalTimeSec": 120,
+      "aggregatedPriceImpactBps": 0,
+      "score": { "cost": 0.97, "speed": 0.92, "reliability": 0.99, "liquidity": 0.95, "total": 0.959 }
+    },
+    {
+      "id": "route_0002_two_hop_eth_arc_opt",
+      "sourceChain": "ethereum",
+      "sourceToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "destinationChain": "optimism",
+      "destinationToken": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+      "amount": "1000000000",
+      "edges": [
+        {
+          "index": 0,
+          "bridgeId": "arc-bridge",
+          "fromChain": "ethereum",
+          "toChain": "arc",
+          "fromToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "toToken": "arcUSDC",
+          "fee": "3000",
+          "estimatedTimeSec": 30,
+          "priceImpactBps": 1
+        },
+        {
+          "index": 1,
+          "bridgeId": "arc-bridge",
+          "fromChain": "arc",
+          "toChain": "optimism",
+          "fromToken": "arcUSDC",
+          "toToken": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+          "fee": "3000",
+          "estimatedTimeSec": 30,
+          "priceImpactBps": 1
+        }
+      ],
+      "totalFee": "6000",
+      "estimatedTotalTimeSec": 60,
+      "aggregatedPriceImpactBps": 2,
+      "score": { "cost": 0.89, "speed": 0.99, "reliability": 0.99, "liquidity": 0.9, "total": 0.9435 }
+    },
+    {
+      "id": "route_0003_three_hop_via_polygon",
+      "sourceChain": "ethereum",
+      "sourceToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "destinationChain": "arbitrum",
+      "destinationToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "amount": "25000000000",
+      "edges": [
+        {
+          "index": 0,
+          "bridgeId": "stargate",
+          "fromChain": "ethereum",
+          "toChain": "polygon",
+          "fromToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "toToken": "0x3c499c542cEF5E3811e1192ce70d8cc03d5c3359",
+          "fee": "8000",
+          "estimatedTimeSec": 240,
+          "priceImpactBps": 14
+        },
+        {
+          "index": 1,
+          "bridgeId": "layerzero",
+          "fromChain": "polygon",
+          "toChain": "arbitrum",
+          "fromToken": "0x3c499c542cEF5E3811e1192ce70d8cc03d5c3359",
+          "toToken": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+          "fee": "6000",
+          "estimatedTimeSec": 180,
+          "priceImpactBps": 4
+        }
+      ],
+      "totalFee": "14000",
+      "estimatedTotalTimeSec": 420,
+      "aggregatedPriceImpactBps": 18,
+      "score": { "cost": 0.74, "speed": 0.45, "reliability": 0.93, "liquidity": 0.7, "total": 0.7035 }
+    }
+  ]
+}

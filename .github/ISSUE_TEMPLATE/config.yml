@@ -1,0 +1,22 @@
+# Disables the "Blank issue" template so that all issues must use one of the
+# structured templates above. Removes ambiguity at intake and ensures triage
+# metadata (labels, assignees) are attached automatically.
+blank_issues_enabled: false
+
+# Friendly shortcuts surfaced on the "New issue" chooser for things that are
+# not bugs or feature requests.
+contact_links:
+  - name: Security vulnerability report
+    url: https://github.com/arcroute/arc-route/security/advisories/new
+    about: |
+      Report security vulnerabilities privately through GitHub Security
+      Advisories. Please do not open a public issue for security problems.
+  - name: Discussions & Questions
+    url: https://github.com/arcroute/arc-route/discussions
+    about: |
+      Ask questions, share ideas, or start a design discussion in GitHub
+      Discussions. Use this for anything that is not a concrete bug or
+      feature request.
+  - name: Documentation
+    url: https://github.com/arcroute/arc-route/tree/main/docs
+    about: Browse the project documentation before opening an issue.

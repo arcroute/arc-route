@@ -1,0 +1,70 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": false,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": false,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "exactOptionalPropertyTypes": false,
+    "forceConsistentCasingInFileNames": true,
+
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true,
+    "incremental": true,
+    "tsBuildInfoFile": ".tsbuildinfo",
+
+    "useDefineForClassFields": true,
+    "experimentalDecorators": false,
+
+    "baseUrl": ".",
+    "paths": {
+      "@arc-route/client": ["packages/client/src/index.ts"],
+      "@arc-route/client/*": ["packages/client/src/*"],
+      "@arc-route/execution": ["packages/execution/src/index.ts"],
+      "@arc-route/execution/*": ["packages/execution/src/*"],
+      "@arc-route/graph": ["packages/graph/src/index.ts"],
+      "@arc-route/graph/*": ["packages/graph/src/*"],
+      "@arc-route/routing-engine": ["packages/routing-engine/src/index.ts"],
+      "@arc-route/routing-engine/*": ["packages/routing-engine/src/*"],
+      "@arc-route/scoring": ["packages/scoring/src/index.ts"],
+      "@arc-route/scoring/*": ["packages/scoring/src/*"],
+      "@arc-route/sdk": ["packages/sdk/src/index.ts"],
+      "@arc-route/sdk/*": ["packages/sdk/src/*"],
+      "@arc-route/shared": ["packages/shared/src/index.ts"],
+      "@arc-route/shared/*": ["packages/shared/src/*"],
+      "@arc-route/types": ["packages/types/src/index.ts"],
+      "@arc-route/types/*": ["packages/types/src/*"]
+    }
+  },
+  "files": [],
+  "include": [],
+  "exclude": ["**/node_modules", "**/dist", "**/build", "**/.next", "**/.turbo"],
+  "references": [
+    { "path": "packages/types" },
+    { "path": "packages/shared" },
+    { "path": "packages/graph" },
+    { "path": "packages/scoring" },
+    { "path": "packages/routing-engine" },
+    { "path": "packages/execution" },
+    { "path": "packages/client" },
+    { "path": "packages/sdk" }
+  ]
+}

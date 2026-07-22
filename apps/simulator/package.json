@@ -1,0 +1,27 @@
+{
+  "name": "@arc-route/simulator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CLI routing simulator that evaluates candidate routes against fixture liquidity.",
+  "type": "module",
+  "bin": {
+    "arc-sim": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "sim": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@arc-route/graph": "workspace:*",
+    "@arc-route/routing-engine": "workspace:*",
+    "@arc-route/scoring": "workspace:*",
+    "@arc-route/shared": "workspace:*",
+    "@arc-route/types": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}
