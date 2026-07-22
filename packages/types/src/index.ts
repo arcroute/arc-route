@@ -17,11 +17,14 @@
 /**
  * A canonical, lowercase identifier for every chain the protocol can touch.
  * The Arc settlement chain is always the terminal destination of a route.
+ *
+ * `robinhood` (Robinhood Chain, EVM L2, chainId 4663) is the launch chain for
+ * the $ROUTE token via the Pons launchpad.
  */
 export type ChainId =
   | "ethereum"
   | "base"
-  | "solana"
+  | "robinhood"
   | "arbitrum"
   | "optimism"
   | "polygon"

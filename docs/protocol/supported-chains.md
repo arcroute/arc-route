@@ -19,6 +19,7 @@ mainnet rollout status).
 | Chain | Chain ID | Status | Notes |
 |-------|----------|--------|-------|
 | Ethereum | 1 | ![active](https://img.shields.io/badge/active-2EA44F) | Primary source chain; deepest liquidity and bridge lanes. |
+| Robinhood Chain | 4663 | ![active](https://img.shields.io/badge/active-2EA44F) | **Launch chain for $ROUTE via [Pons](https://docs.ponsfamily.com/).** EVM L2 with native stablecoin rails. |
 | Base | 8453 | ![active](https://img.shields.io/badge/active-2EA44F) | L2; strong USDC depth, CCTP-supported. |
 | Arbitrum One | 42161 | ![active](https://img.shields.io/badge/active-2EA44F) | L2; broad DEX and bridge coverage. |
 | Optimism | 10 | ![active](https://img.shields.io/badge/active-2EA44F) | L2; part of the initial chain set. |
@@ -75,8 +76,8 @@ const route = await sdk.route({
 
 ## Summary
 
-- Five active EVM chains form the initial routable set: Ethereum, Base,
-  Arbitrum One, Optimism, and Polygon PoS.
+- Six active EVM chains form the routable set: Ethereum, **Robinhood Chain**
+  (the $ROUTE launch chain), Base, Arbitrum One, Optimism, and Polygon PoS.
 - A planned/exploring set (Avalanche, Blast, Mode, zkSync, Scroll, Solana) is
   queued for Phase 2/3.
 - Chains activate only when bridge coverage, liquidity ingestion, gas

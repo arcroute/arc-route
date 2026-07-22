@@ -7,11 +7,17 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white)](./tsconfig.json)
 [![pnpm](https://img.shields.io/badge/pnpm-9-F69220?logo=pnpm&logoColor=white)](./package.json)
 [![X](https://img.shields.io/badge/X-%40arcroutesol-000000?logo=x&logoColor=white)](https://x.com/arcroutesol)
+[![Launch](https://img.shields.io/badge/$ROUTE-Pons_on_Robinhood_Chain-CCFF00?style=flat)](./docs/protocol/robinhood-chain.md)
 
 Arc Route is a cross-chain routing engine that discovers, simulates, scores, and
 atomically executes multi-hop paths for moving liquidity onto the Arc network.
 It treats fragmented liquidity, gas overhead, and bridge risk as a single graph
 problem and returns the best end-to-end route for any intent.
+
+> **Launch** — `$ROUTE` launches on **[Robinhood Chain](./docs/protocol/robinhood-chain.md)**
+> (chain ID `4663`) via the **[Pons](https://docs.ponsfamily.com/)** launchpad.
+> The contract address is announced at launch. See
+> [tokenomics](./docs/tokenomics/overview.md) for details.
 
 ---
 
@@ -169,7 +175,7 @@ See [ROADMAP.md](./ROADMAP.md) for the full breakdown.
 | Routing | [route scoring](./docs/routing/route-scoring.md), [gas abstraction](./docs/routing/gas-abstraction.md), [liquidity aggregation](./docs/routing/liquidity-aggregation.md), [simulation engine](./docs/routing/simulation-engine.md), [failure & recovery](./docs/routing/failure-recovery.md) |
 | Bridges | [bridge selection](./docs/bridges/bridge-selection.md), [supported bridges](./docs/bridges/supported-bridges.md) |
 | Security | [settlement](./docs/security/settlement.md) |
-| Protocol | [supported chains](./docs/protocol/supported-chains.md), [future integrations](./docs/protocol/future-integrations.md) |
+| Protocol | [supported chains](./docs/protocol/supported-chains.md), [Robinhood Chain & Pons launch](./docs/protocol/robinhood-chain.md), [future integrations](./docs/protocol/future-integrations.md) |
 | Tokenomics | [ROUTE overview](./docs/tokenomics/overview.md) |
 | API | [SDK reference](./docs/api/sdk-reference.md) |
 

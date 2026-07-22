@@ -50,6 +50,14 @@ behavior — something pure off-chain reputation cannot provide. Concentrating
 the token's role on staking and alignment keeps it tied to protocol safety
 rather than speculation.
 
+## Launch
+
+`$ROUTE` launches on **[Robinhood Chain](../protocol/robinhood-chain.md)** (chain
+ID `4663`) via the **[Pons](https://docs.ponsfamily.com/)** fair-launch
+launchpad, with a fixed supply of 1,000,000,000 ROUTE. The contract address is
+announced at launch — until then there is no official `$ROUTE`, and any token
+claiming to be Arc Route is an impersonation.
+
 ## Provisional allocations (subject to change)
 
 Final allocations, percentages, and vesting schedules will be published in a
